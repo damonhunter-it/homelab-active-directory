@@ -122,7 +122,7 @@ homelab\j.rogers
 
 ![domain-joined](Screenshots/03-domain-joined.png)
 
-<!-- ![whoami](Screenshots/04-whoami.png) -->
+![whoami](Screenshots/04-whoami.png)
 
 ---
 
